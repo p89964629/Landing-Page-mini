@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Landing Page | Mentoria</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      background: white;
+      color: #1e1e1e;
+      line-height: 1.6;
+      padding: 20px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      color: #6a00ff;
+    }
+
+    p.subheadline {
+      color: #555;
+      font-size: 1.2rem;
+      margin-top: 10px;
+    }
+
+    .cta {
+      margin-top: 30px;
+      text-align: center;
+    }
+
+    .cta button {
+      background: #00ffd1;
+      color: #000;
+      padding: 14px 32px;
+      font-size: 1rem;
+      font-weight: bold;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .cta button:hover {
+      background: #00c9a6;
+    }
+
+    .benefits {
+      max-width: 800px;
+      margin: 40px auto;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .benefits div {
+      background: #f9f9f9;
+      padding: 20px;
+      border-radius: 10px;
+      border-left: 5px solid #6a00ff;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 60px;
+      font-size: 0.9rem;
+      color: #999;
+    }
+
+    @media (min-width: 768px) {
+      .benefits {
+        flex-direction: row;
+        justify-content: space-between;
+      }
+
+      .benefits div {
+        flex: 1;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Transforme Seu Conhecimento em Resultados</h1>
+    <p class="subheadline">Mentoria intensiva com foco em resultado real. Aprenda, aplique e evolua.</p>
+  </header>
+
+  <div class="cta">
+    <button>Quero Participar</button>
+  </div>
+
+  <section class="benefits">
+    <div>
+      <h3>🚀 Estratégia Real</h3>
+      <p>Aprenda com quem aplica de verdade. Nada de promessas vazias.</p>
+    </div>
+    <div>
+      <h3>🎯 Aplicação Direta</h3>
+      <p>Conteúdo que você coloca em prática desde o primeiro dia.</p>
+    </div>
+    <div>
+      <h3>💼 Acompanhamento</h3>
+      <p>Suporte individual e orientação contínua durante o processo.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    © 2025 • Sua Marca ou Nome
+  </footer>
+</body>
+</html>
